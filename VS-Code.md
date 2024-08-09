@@ -9,4 +9,8 @@
 
 ### [extensions.json](https://code.visualstudio.com/docs/editor/extension-marketplace#_workspace-recommended-extensions)
 
+```shell
+code --list-extensions
+```
+
 ### [launch.json](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations)
