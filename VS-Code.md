@@ -14,3 +14,10 @@ code --list-extensions
 ```
 
 ### [launch.json](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations)
+
+## Extensions
+
+### Other
+
+- [Diff Viewer](https://marketplace.visualstudio.com/items?itemName=caponetto.vscode-diff-viewer)
+  [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/caponetto/vscode-diff-viewer)
