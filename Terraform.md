@@ -2,6 +2,8 @@
 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/hashicorp/terraform)
 
+`Infrastructure as code`(`IaC`)
+
 ## [Providers](https://registry.terraform.io/browse/providers)
 
 - [GitHub](https://registry.terraform.io/providers/integrations/github/)
