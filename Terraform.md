@@ -7,3 +7,4 @@
 ## [Providers](https://registry.terraform.io/browse/providers)
 
 - [GitHub](https://registry.terraform.io/providers/integrations/github/)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/integrations/terraform-provider-github)
