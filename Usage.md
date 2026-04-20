@@ -12,7 +12,7 @@
 ### Duration
 
 ```
-fields @timestamp, @xrayTraceId, @duration, @initDuration
+fields @timestamp, @xrayTraceId, @duration, @billedDuration, @initDuration
 | filter @type = "REPORT"
 | sort @timestamp desc
 ```
