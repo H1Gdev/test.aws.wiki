@@ -2,9 +2,19 @@
 
 ## Logs Insights
 
+### Log level
+
 ```
 | filter level='ERROR'
 | filter level in['ERROR', 'INFO']
+```
+
+### Duration
+
+```
+fields @timestamp, @xrayTraceId, @duration, @initDuration
+| filter @type = "REPORT"
+| sort @timestamp desc
 ```
 
 # AWS Lambda
