@@ -37,7 +37,36 @@ stdlib
 @enduml
 ```
 
+- [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/awslabs/aws-icons-for-plantuml)
 
+```plantuml
+@startuml awslib
+
+!include <awslib/AWSCommon>
+!include <awslib/AWSSimplified>
+!include <awslib/Groups/AWSCloud>
+!include <awslib/ApplicationIntegration/EventBridge>
+!include <awslib/Compute/Lambda>
+!include <awslib/Database/Aurora>
+!include <awslib/ManagementGovernance/SystemsManager>
+!include <awslib/Storage/SimpleStorageService>
+
+AWSCloudGroup(cloud, "AWS") {
+  EventBridge(eb, "Amazon EventBridge", "")
+  Lambda(lambda, "AWS Lambda", "")
+  Aurora(database, "Aurora", "")
+  SystemsManager(sm, "", "")
+  SimpleStorageService(s3, "S3 bucket", "")
+}
+
+eb-[dotted]r-> lambda: start
+lambda -u-> systems_manager: get
+lambda -r-> s3: delete
+lambda -d-> database: update
+s3 --[hidden]d-> database
+
+@enduml
+```
 
 ### Other
 
