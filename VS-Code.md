@@ -60,7 +60,7 @@ AWSCloudGroup(cloud, "AWS") {
 }
 
 eb-[dotted]r-> lambda: start
-lambda -u-> systems_manager: get
+lambda -u-> sm: get
 lambda -r-> s3: delete
 lambda -d-> database: update
 s3 --[hidden]d-> database
