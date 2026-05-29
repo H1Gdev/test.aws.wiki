@@ -24,8 +24,23 @@ code --list-extensions
 
 #### [PlantUML](https://plantuml.com/)
 
+##### [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/plantuml/plantuml)
+
 ```plantuml
+@startuml
+version
+@enduml
 ```
+
+##### [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/plantuml/plantuml-stdlib)
+
+```plantuml
+@startuml
+stdlib
+@enduml
+```
+
+
 
 ### Other
 
