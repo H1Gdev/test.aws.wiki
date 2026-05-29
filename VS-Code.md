@@ -17,6 +17,16 @@ code --list-extensions
 
 ## Extensions
 
+### UML
+
+- [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/qjebbs/vscode-plantuml)
+
+#### [PlantUML](https://plantuml.com/)
+
+```plantuml
+```
+
 ### Other
 
 - [Diff Viewer](https://marketplace.visualstudio.com/items?itemName=caponetto.vscode-diff-viewer)
