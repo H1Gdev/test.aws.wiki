@@ -55,8 +55,8 @@ AWSCloudGroup(cloud, "AWS") {
   EventBridge(eb, "Amazon EventBridge", "")
   Lambda(lambda, "AWS Lambda", "")
   Aurora(database, "Aurora", "")
-  SystemsManager(sm, "", "")
-  SimpleStorageService(s3, "S3 bucket", "")
+  SystemsManager(sm, "Parameter Store", "")
+  SimpleStorageService(s3, "S3 Bucket", "")
 }
 
 eb-[dotted]r-> lambda: start
