@@ -37,7 +37,14 @@ stdlib
 @enduml
 ```
 
+##### [stdlib](https://plantuml.com/stdlib)
+
+###### awslib
+
 - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/awslabs/aws-icons-for-plantuml)
+
+<details>
+<summary>Sample of <u>awslib</u></summary>
 
 ```plantuml
 @startuml use awslib
@@ -67,6 +74,8 @@ s3 --[hidden]d-> database
 
 @enduml
 ```
+
+</details>
 
 ### Other
 
