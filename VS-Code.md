@@ -80,7 +80,7 @@ s3 --[hidden]d-> database
 <details>
 <summary>Investigate <u>awslib</u></summary>
 
-1. [Lambda](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L15-L16)
+1. [Lambda()](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L15-L16)
    ```txt
    <<Lambda>>
    e_label
