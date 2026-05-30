@@ -80,29 +80,29 @@ s3 --[hidden]d-> database
 <details>
 <summary>Investigate <u>awslib</u></summary>
 
-1. [Lambda()](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L15-L16)
-   ```txt
-   <<Lambda>>
-   e_label
-   $LambdaIMG
-   [e_techn]
-   
-   e_descr
-   ```
-   - [!include <awslib/Compute/Lambda>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml)
-2. [AWSEntity](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml#L96-L102)
-   ```plantuml
-   rectangle
-       "==e_label\n$AWSImg(e_sprite)\n//<size:TECHN_FONT_SIZE>[e_techn]</size>//\n\n e_descr"
-       <<e_stereo>>
-       as e_alias
-   ```
-   - [!include <awslib/AWSCommon>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml)
-3. [AWSEntity](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml#L23-L29)
-   - [!include <awslib/AWSSimplified>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml)
-   - [hide stereotype](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml#L7)
-4. [$AWSImg](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml#L88-L90)
-   - [$LambdaIMG](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L10-L12)
+- [Lambda()](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L15-L16)
+  ```txt
+  <<Lambda>>
+  e_label
+  $LambdaIMG
+  [e_techn]
+  
+  e_descr
+  ```
+  - [!include <awslib/Compute/Lambda>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml)
+- [AWSEntity](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml#L96-L102)
+  ```plantuml
+  rectangle
+      "==e_label\n$AWSImg(e_sprite)\n//<size:TECHN_FONT_SIZE>[e_techn]</size>//\n\n e_descr"
+      <<e_stereo>>
+      as e_alias
+  ```
+  - [!include <awslib/AWSCommon>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml)
+- [AWSEntity](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml#L23-L29) (Overwrite)
+  - [!include <awslib/AWSSimplified>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml)
+  - [hide stereotype](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml#L7)
+- [$AWSImg](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml#L88-L90)
+  - [$LambdaIMG](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L10-L12)
 
 </details>
 
