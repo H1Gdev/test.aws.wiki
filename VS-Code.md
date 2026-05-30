@@ -81,21 +81,33 @@ s3 --[hidden]d-> database
 <summary>Investigate <u>awslib</u></summary>
 
 1. [Lambda](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L15-L16)
-   - `Stereotype` is `<<Lambda>>`
-   - `e_alias`
-   - `e_label` is label.
-   - `e_techn` is `[e_techn]`
-   - `e_descr`
-2. [!include <awslib/Compute/Lambda>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml)
-3. [AWSEntity](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml#L96-L102)
-   - `e_stereo` outputs `<<e_stereo>>`
-   - `e_label` outputs `e_label`
-   - `e_alias`
-   - `e_label` is label.
-   - `e_techn` is `[e_techn]`
-   - `e_descr`
-4. [!include <awslib/AWSCommon>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml)
-
+   ```txt
+   <<Lambda>>
+   e_label
+   $LambdaIMG
+   [e_techn]
+   
+   e_descr
+   ```
+   - [!include <awslib/Compute/Lambda>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml)
+2. [AWSEntity](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml#L96-L102)
+   ```plantuml
+   rectangle
+       "==e_label\n$AWSImg(e_sprite)\n//<size:TECHN_FONT_SIZE>[e_techn]</size>//\n\n e_descr"
+       <<e_stereo>>
+       as e_alias
+   ```
+   - [!include <awslib/AWSCommon>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml)
+3. [AWSEntity](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml#L23-L29)
+   ```plantuml
+   rectangle
+       "$AWSImg(e_sprite)\n\n==e_label"
+       <<e_stereo>>
+       as e_alias
+   ```
+   - [!include <awslib/AWSSimplified>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml)
+4. [$AWSImg](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml#L88-L90)
+   - [$LambdaIMG](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L10-L12)
 
 </details>
 
