@@ -77,6 +77,15 @@ s3 --[hidden]d-> database
 
 </details>
 
+<details>
+<summary>Investigate <u>awslib</u></summary>
+
+1. [Lambda](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L15-L16)
+2. [awslib/Compute/Lambda](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml)
+
+
+</details>
+
 ### Other
 
 - [Diff Viewer](https://marketplace.visualstudio.com/items?itemName=caponetto.vscode-diff-viewer)
