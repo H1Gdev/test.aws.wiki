@@ -24,6 +24,9 @@ code --list-extensions
 
 #### [PlantUML](https://plantuml.com/)
 
+<details>
+<summary>Details about <u>PlantUML</u></summary>
+
 - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/plantuml/plantuml)
   [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/plantuml/plantuml-stdlib)
 
@@ -67,6 +70,7 @@ s3 --[hidden]d-> database
 
 @enduml
 ```
+</details>
 
 ### Other
 
