@@ -100,6 +100,7 @@ s3 --[hidden]d-> database
    - [!include <awslib/AWSCommon>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml)
 3. [AWSEntity](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml#L23-L29)
    - [!include <awslib/AWSSimplified>](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml)
+   - [hide stereotype](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSSimplified.puml#L7)
 4. [$AWSImg](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/AWSCommon.puml#L88-L90)
    - [$LambdaIMG](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L10-L12)
 
