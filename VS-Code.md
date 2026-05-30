@@ -15,7 +15,7 @@ code --list-extensions
 
 ### [launch.json](https://code.visualstudio.com/docs/editor/debugging#_launch-configurations)
 
-## Extensions
+## [Extensions](https://marketplace.visualstudio.com/)
 
 ### UML
 
