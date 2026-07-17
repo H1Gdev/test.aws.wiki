@@ -1,6 +1,6 @@
 # CloudWatch
 
-## Logs Insights
+## Log Analytics
 
 ### Log level
 
