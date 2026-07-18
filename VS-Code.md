@@ -21,6 +21,8 @@ code --list-extensions
 
 - [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
   - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/qjebbs/vscode-plantuml)
+- [Mermaid]()
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/mermaid-js/mermaid)
 
 #### [PlantUML](https://plantuml.com/)
 
@@ -105,6 +107,10 @@ s3 --[hidden]d-> database
   - [$LambdaIMG](https://github.com/awslabs/aws-icons-for-plantuml/blob/v14.0/dist/Compute/Lambda.puml#L10-L12)
 
 </details>
+
+#### [Mermaid](https://mermaid.ai/)
+
+- [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/mermaid-js/mermaid)
 
 ### Other
 
