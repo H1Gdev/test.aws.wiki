@@ -113,6 +113,9 @@ s3 --[hidden]d-> database
 - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/mermaid-js/mermaid)
   [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/Mermaid-Chart/vscode-mermaid-chart)
 
+```mermaid
+```
+
 ### Other
 
 - [Diff Viewer](https://marketplace.visualstudio.com/items?itemName=caponetto.vscode-diff-viewer)
