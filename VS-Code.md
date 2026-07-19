@@ -116,7 +116,7 @@ s3 --[hidden]d-> database
 ```mermaid
 ```
 
-##### Preview
+##### Preview in Markdown
 
 - GitHub
 - Visual Studio Code
