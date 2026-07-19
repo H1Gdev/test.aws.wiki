@@ -113,6 +113,8 @@ s3 --[hidden]d-> database
 - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/mermaid-js/mermaid)
   [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/Mermaid-Chart/vscode-mermaid-chart)
 
+##### [GitGraph Diagrams](https://mermaid.ai/open-source/syntax/gitgraph.html#gitgraph-diagrams)
+
 ```mermaid
 ---
 title: Example Git diagram
@@ -129,7 +131,6 @@ gitGraph
    commit
    commit
 ```
-[GitGraph Diagrams](https://mermaid.ai/open-source/syntax/gitgraph.html#gitgraph-diagrams)
 
 ##### Preview in Markdown
 
