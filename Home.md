@@ -23,6 +23,7 @@ fields @timestamp, @xrayTraceId, @duration, @billedDuration, @initDuration
 - [AWS Lambda Power Tuning](https://github.com/alexcasalboni/aws-lambda-power-tuning)
   - [SAR](https://serverlessrepo.aws.amazon.com/applications/arn:aws:serverlessrepo:us-east-1:451282441545:applications~aws-lambda-power-tuning)
   - `AWS Step Functions`
+- `On-demand` vs. `Provisioned`
 
 # Amazon API Gateway
 
