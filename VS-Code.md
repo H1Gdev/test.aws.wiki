@@ -140,6 +140,11 @@ s3 --[hidden]d-> database
 
 </details>
 
+### PDF
+
+- [Markdown Snapshot PDF](https://marketplace.visualstudio.com/items?itemName=Shima.markdown-snapshot-pdf)
+  - [![GitHub](https://img.shields.io/badge/-GitHub-181717.svg?logo=github)](https://github.com/qs990lab/markdown-snapshot-pdf-extension)
+
 ### Other
 
 - [Diff Viewer](https://marketplace.visualstudio.com/items?itemName=caponetto.vscode-diff-viewer)
